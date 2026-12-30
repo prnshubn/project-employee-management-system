@@ -8,10 +8,10 @@
 		<version>2.7.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>Project</groupId>
-	<artifactId>SpringBoot_Back-end</artifactId>
+	<groupId>com.employeemanagement</groupId>
+	<artifactId>employee-management-backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SpringBoot_Back-end</name>
+	<name>employee-management-backend</name>
 	<description>Back-end for Employee Management System</description>
 	<properties>
 		<java.version>1.8</java.version>

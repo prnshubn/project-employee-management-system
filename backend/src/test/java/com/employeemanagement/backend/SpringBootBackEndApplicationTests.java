@@ -1,4 +1,4 @@
-package Employee_Management_System.Backend;
+package com.employeemanagement.backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

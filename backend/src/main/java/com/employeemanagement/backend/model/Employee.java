@@ -1,4 +1,4 @@
-package Employee_Management_System.Backend.model;
+package com.employeemanagement.backend.model;
 
 import javax.persistence.Column;
 import javax.persistence.Entity;

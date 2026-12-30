@@ -1,4 +1,4 @@
-package Employee_Management_System.Backend.exception;
+package com.employeemanagement.backend.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.ResponseStatus;

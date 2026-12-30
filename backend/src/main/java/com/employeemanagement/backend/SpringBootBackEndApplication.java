@@ -1,4 +1,4 @@
-package Employee_Management_System.Backend;
+package com.employeemanagement.backend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
